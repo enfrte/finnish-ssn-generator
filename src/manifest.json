@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Finnish SSN Generator",
+  "version": "1.0",
+  "description": "Generate valid Finnish SSNs",
+  "permissions": ["storage", "clipboardWrite"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png"
+    }
+  },
+  "icons": {
+    "48": "icons/icon48.png"
+  }
+}
